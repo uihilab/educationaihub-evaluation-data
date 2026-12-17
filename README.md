@@ -58,7 +58,7 @@ Row 2 of the CSV contains the exact prompt shown to participants in Qualtrics fo
 ## Not included
 
 - The 4 excluded submissions that failed pre-specified screening (comprehension check, single-video viewing, or sub-runtime completion below 364 s) are not included in `education_ai_hub_survey_deidentified.csv`.
-- Platform source code, private course databases, and walkthrough video files are not included in this repository.
+- Platform source code, database queries, and walkthrough video files are not included in this repository.
 
 ## Ethics and privacy
 
