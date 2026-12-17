@@ -44,7 +44,7 @@ Row 2 of the CSV contains the exact prompt shown to participants in Qualtrics fo
 | `Q6_AI_1` to `Q6_AI_5` | Block 4: 5-item AI-Enabled Features block covering value beyond LMS, output clarity, course grounding/trust, Socratic scaffolding, and instructor oversight (5-point Likert) |
 | `Q7_Viz_1` to `Q7_Viz_4` | Block 5: 4-item Visualizations, Virtual Labs, and Analytics block covering interactive labs/visualizations, epistemic analytics, label clarity, and dashboard information density (5-point Likert) |
 | `Q8_DesignAcc_1`, `Q8_DesignAcc_2` | Block 6: 2 standalone Interface Design and Accessibility items covering visual layout/navigation and built-in Accessibility Preferences (5-point Likert) |
-| `Q9_Barriers` | Block 6: multi-select perceived real-world course adoption barriers checklist (participants who selected `Other` elaborated in `Q10` to `Q12`) |
+| `Q9_Barriers` | Block 6: multi-select perceived real-world course adoption barriers checklist (no separate `_TEXT` column was exported by Qualtrics; participants who selected `Other` elaborated in `Q10` to `Q12`) |
 | `Q10_MostValuable` | Block 7: open-ended feedback on most valuable student-side or instructor-side features |
 | `Q11_ConfusingOrConcerning` | Block 7: open-ended feedback on confusing, unnecessary, or concerning features, visualizations, or AI outputs |
 | `Q12_Improvements` | Block 7: open-ended feedback on the single highest-priority improvement or additional feature |
