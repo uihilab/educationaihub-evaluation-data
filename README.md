@@ -62,4 +62,4 @@ Row 2 of the CSV contains the exact prompt shown to participants in Qualtrics fo
 
 ## Ethics and privacy
 
-This evaluation was reviewed and granted an exempt determination by the Tulane University Social-Behavioral Institutional Review Board (Protocol #2026-1368). The survey collected no names, Prolific IDs, or other direct personal identifiers, and identifying Qualtrics metadata (IP addresses, geolocation coordinates, timestamps, and response/session IDs) were removed prior to sharing.
+This research was reviewed and granted an exempt determination by the Tulane University Social-Behavioral Institutional Review Board (Protocol #2026-1368; approved October 1, 2026) under 45 CFR 46.104(d)(2) and (d)(3), as it involved anonymous online survey and system evaluation procedures posing minimal risk.
